@@ -2,7 +2,7 @@ def main():
     print("Hello, GitHub!")
     print("I'm Rikki, an Information Engineering student at SCUT.")
     print("My journey into AI starts here!")
-    print("This is my first Git experiment!")
+    print("This is the MAIN branch!")
 
 
 if __name__ == "__main__":
