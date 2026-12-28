@@ -1,0 +1,8 @@
+def main():
+    print("Hello, GitHub!")
+    print("I'm Rikki, an Information Engineering student at SCUT.")
+    print("My journey into AI starts here!")
+
+
+if __name__ == "__main__":
+    main()
